@@ -22,30 +22,41 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/exactograph-rw6-432x514.mwz",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - Redmi Watch 6.mwz",
+      "versionCode": 65792
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/exactograph-band10-212x520.mwz",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - 小米手环 10.mwz",
+      "versionCode": 65792
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/exactograph-band10-212x520-xmb11.mwz",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - 小米手环 10-xmb11.mwz",
+      "versionCode": 65792
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/exactograph-band9-192x490.mwz",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - 小米手环 9.mwz",
+      "versionCode": 65792
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/exactograph-band9pro-336x480.mwz",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - 小米手环 9 Pro.mwz",
+      "versionCode": 65792
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/精准 - 小米手环 10 Pro.mwz",
+      "versionCode": 65792
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "1.1.0",
+      "strategy": "prompt",
+      "reason": "非常重要的更新"
+    }
+  }
 }
